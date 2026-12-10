@@ -1,0 +1,31 @@
+artist_id,design,works,contrast,period,blocker_or_review,priority,artist,inventory_tracks,status
+A01,within_project,Sex Packets; Sons of the P,Shock G vs Humpty Hump,1990–1991,"Vocal credits, then verse-level attribution; group-member voices",P0,Shock G,25,planned_not_validated
+A02,career_recurrence,Whut? Thee Album; Dare Iz a Darkside; Muddy Waters; Malpractice,Sooperman Luva vs Redman,1992–2001,Find same-album comparator songs and check whether narrator is the named character,P1,Redman,8,planned_not_validated
+A03,screen_only,It Was Written; Nastradamus,Nas Escobar vs Nas,1996–1999,Independent proof of recurring persona; gun narrator separate,P2,Nas,14,planned_not_validated
+A04,career_recurrence,Ironman; Twelve Reasons to Die I/II,Tony Starks vs other Ghostface voices,1996–2015,Need earlier album and 2015 sequel; fictional character and guest roles,P1,Ghostface Killah,12,planned_not_validated
+A05,career_recurrence,"Dr. Octagonecologyst; First Come, First Served; Black Elvis",Dr. Octagon vs Dr. Dooom vs Black Elvis,1996–2023,Inventory early Octagon and Black Elvis; date-matched persona comparisons,P1,Kool Keith,35,planned_not_validated
+A06,screen_only,All Eyez on Me; The Don Killuminati,2Pac vs Makaveli,1996,Only release alias established; need independent persona evidence,P2,2Pac,12,planned_not_validated
+A07,within_project_and_career,The Slim Shady LP; The Marshall Mathers LP; The Death of Slim Shady,Eminem vs Slim Shady vs Marshall Mathers,1999–2024,Identify parallel speakers; do not infer persona from vulgarity or intimacy,P0,Eminem,91,planned_not_validated
+A08,near_year,Vaudeville Villain; MM..FOOD,Viktor Vaughn vs MF DOOM,2003–2004,Guest verses and role changes; exclude King Geedorah tracks without DOOM,P0,MF DOOM,51,planned_not_validated
+A09,career_recurrence,Bobby Digital in Stereo; Digital Bullet; Birth of a Prince; Digi Snacks,Bobby Digital vs RZA,1998–2008,Later tracklists and non-Bobby voice still missing,P1,RZA,21,planned_not_validated
+A10,narrative,Damien trilogy,D vs Damien,1998–2001,Dialogue attribution and speaker credit; separate from persona analysis,P2,DMX,3,planned_not_validated
+A11,within_song,The Unseen; The Further Adventures of Lord Quas,Madlib vs Quasimoto,2000–2005,Speaker shifts; vocal processing alone not a text label,P0,Madlib,29,planned_not_validated
+A12,same_year,Both Sides of the Brain; Deltron 3030,Del vs Deltron Zero,2000,Guest verses and narrative shifts; later Event II for recurrence,P0,Del the Funky Homosapien,28,planned_not_validated
+A13,narrative,Disposable Arts; A Long Hot Summer,Narrator vs other narrative speakers,2001–2004,Separate narrative corpus; verify speaker and authorship,P2,Masta Ace,24,planned_not_validated
+A14,near_year,Labor Days; Bazooka Tooth,Aesop Rock vs Bazooka Tooth,2001–2003,Project effect; validate each voice before using,P1,Aesop Rock,29,planned_not_validated
+A15,within_project,T.I. vs. T.I.P.,T.I. vs T.I.P.,2007,Act labels; exclude intros and confrontation from pure test,P0,T.I.,18,planned_not_validated
+A16,within_project_and_career,Everready; The Storm,King vs Clown vs G,2006–2016,2016 mapping available; 2006 comparison conditional on independent track mapping,P0,Tech N9ne,20,planned_not_validated
+A17,within_project,B.o.B vs. Bobby Ray,B.o.B vs Bobby Ray,2009,Rap vs singing confounding; restrict analysis to rap portions,P0,B.o.B,22,planned_not_validated
+A18,career_recurrence,Bastard; Goblin; Wolf; IGOR; Call Me If You Get Lost,Wolf Haley vs other personas,2009–2024,Later projects and independently identifiable segments; no assumption by release,P1,"Tyler, the Creator",49,planned_not_validated
+A19,within_song,Pink Friday; Roman Reloaded,Roman vs Martha vs Nicki,2010–2012,"Need additional independent songs, distinguish pop sections and guests",P1,Nicki Minaj,21,planned_not_validated
+A20,narrative,"good kid, m.A.A.d city",Narrative speakers,2012,Separate narrative corpus,P2,Kendrick Lamar,12,planned_not_validated
+A21,same_year,Watching Movies with the Sound Off; Delusional Thomas,Mac Miller vs Delusional Thomas,2013,Verify lyricist/guest segments; compare rap only,P0,Mac Miller,26,planned_not_validated
+A22,career_contrast,32 Zel / Planet Shrooms; Melt My Eyez See Your Future,Named personas vs Denzel,2015–2022,Persona abandonment case; not repeated matched-persona longitudinal pair,P1,Denzel Curry,28,planned_not_validated
+A23,same_year,Bobby Tarantino II; YSIV,Bobby Tarantino vs Young Sinatra,2018,Project labels candidate; Warm It Up exception; need independent labels,P1,Logic,27,planned_not_validated
+A24,within_project,Lil Boat,Lil Boat vs Lil Yachty,2016,Narrator and rap/sung segmentation,P1,Lil Yachty,13,planned_not_validated
+A25,near_year,Tales of Tacobella; Nasty,Tacobella vs Rico,2017–2018,Need comparator tracks and explicit labels,P1,Rico Nasty,11,planned_not_validated
+A26,screen_only,KOD,J. Cole vs kiLL edward,2018,Two self-features; likely insufficient independent rap text,P2,J. Cole,2,planned_not_validated
+A27,near_year,Tina Snow; Fever; Suga,Tina Snow vs Hot Girl Meg vs Suga,2018–2020,Album claims; validate exceptions and lyricist credits,P1,Megan Thee Stallion,33,planned_not_validated
+A28,near_year,Drip or Drown 2; WUNNA,Gunna vs Wunna,2019–2020,Independent proof of song persona beyond release branding,P1,Gunna,34,planned_not_validated
+A29,within_project,Eternal Atake,Baby Pluto vs Renji vs Uzi,2020,Acts 6/6/4; exclude bonuses; vocal mode matched,P0,Lil Uzi Vert,18,planned_not_validated
+A30,screen_only,Scarlet,Doja Cat vs Scarlet,2023,Visual character only until verbal attribution established,P2,Doja Cat,17,planned_not_validated

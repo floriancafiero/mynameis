@@ -1,0 +1,1 @@
+annotation_id,annotator_id,track_id,recording_id,recording_version,text_source_id,text_sha256,start_line_inclusive,end_line_exclusive,start_ms,end_ms,performer_id,lyricist_id,lyricist_confidence,narrator_id,persona_id,persona_confidence,voice_kind,mode,speech_form,addressee,quoted_speech,borrowed_text,refrain_group,evidence_id,evidence_type,evidence_scope,decision_status,notes

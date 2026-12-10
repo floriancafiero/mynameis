@@ -1,0 +1,8 @@
+track_id,artist,title,locator,persona_candidate,evidence_url,rationale,status
+T0394,Shock G,The Humpty Dance,credited vocal passages,Humpty Hump,https://musicbrainz.org/release/d57249a1-a7ec-4462-b2a8-c53facc98d7c,Vocal credit; confirm exact boundaries and other voices,seed_not_gold
+T0395,Shock G,The Way We Swing,credited vocal passages,Shock G,https://musicbrainz.org/release/d57249a1-a7ec-4462-b2a8-c53facc98d7c,Multiple vocalists; isolate Shock G only,seed_not_gold
+T0582,Nicki Minaj,Roman's Revenge,closing dialogue,Martha Zolanski,https://www.theguardian.com/music/2010/nov/28/nicki-minaj-interview-hermione-hoby,Interview identifies Roman mother near ending; exact lines not aligned,seed_not_gold
+T0582,Nicki Minaj,Roman's Revenge,Nicki rap portions,Roman Zolanski,https://www.theguardian.com/music/2010/nov/28/nicki-minaj-interview-hermione-hoby,Roman identified by contemporary interview; exclude Eminem and split ending,seed_not_gold
+T0632,Logic,Warm It Up,Young Sinatra credited portions,Young Sinatra / Bobby Tarantino,https://open.spotify.com/album/6AwR1bVxYQgWJOCznFqvU6,Self-credit shows album default is insufficient; resolve specific voice locally,seed_not_gold
+T0663,J. Cole,The Cut Off,credited self-feature,kiLL edward,https://en.wikipedia.org/wiki/KOD_(album),Self-feature only; exact boundaries and sung vs rap must be checked,seed_not_gold
+T0664,J. Cole,FRIENDS,credited self-feature,kiLL edward,https://en.wikipedia.org/wiki/KOD_(album),Self-feature only; exact boundaries and sung vs rap must be checked,seed_not_gold

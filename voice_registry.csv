@@ -1,0 +1,9 @@
+artist,voice_id,voice_kind,label,notes
+Eminem,EM_MARSHALL,recurring_persona,Marshall Mathers,Autobiographical/private identity; not inferred merely from emotional subject
+Eminem,EM_EMINEM,recurring_persona,Eminem,"Public professional identity, not equivalent to performer"
+Eminem,EM_SHADY,recurring_persona,Slim Shady,Explicit alter ego
+Eminem,EM_STAN,narrative_character,Stan,Single narrative role; not recurring artist persona
+Eminem,EM_MATTHEW,narrative_character,Matthew Mitchell,Stan sequel
+Eminem,EM_CONSCIENCE,personification,Conscience,Not automatically Shady
+Eminem,EM_BRABBIT,film_character,B-Rabbit,Separate film-role dimension
+Eminem,UNKNOWN,unknown,Unresolved,Retain ambiguity

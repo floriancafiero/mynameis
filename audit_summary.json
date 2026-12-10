@@ -1,0 +1,18 @@
+{
+  "tracks": 787,
+  "new": 54,
+  "artists": 30,
+  "evidence_records": 152,
+  "tracks_with_evidence": 92,
+  "previous_tracks_with_new_evidence": 70,
+  "queue": {
+    "later_review": 474,
+    "wave_2_matched_year": 112,
+    "secondary_screen": 110,
+    "wave_1_same_project": 57,
+    "exclude_review": 34
+  },
+  "duplicate_flagged": 8,
+  "gold": 0,
+  "lyrics": 0
+}

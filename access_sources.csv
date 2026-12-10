@@ -1,0 +1,7 @@
+source,url,availability,scope,priority,action
+Park et al. 2026,https://doi.org/10.1140/epjds/s13688-026-00630-9,raw text upon reasonable request,66275 rap lyrics; period and artist coverage to check,1,Request matching subset and permitted research use
+Rap Almanac,https://www.rapresearchlab.com/rapalmanac,API announced; access and raw text entitlement unverified,over one million computational lyric analyses,2,Request research access and coverage
+MCFlow,https://github.com/Computational-Cognitive-Musicology-Lab/MCFlow,public transcriptions; underlying rights to check,124 songs 1979-2014,3,Use as flow calibration if overlap sufficient
+LYRAP,https://doi.org/10.20378/irb-46512,research access via CQPweb upon request,US rap lyrics over 25 years,3,Check export and matching coverage
+LyricFind corpus,https://smcnus.org/lyrics/,downloadable bag of words,275905 lyrics; not suitable for segment order,4,Possible lexical-only control
+OHHLA,https://www.ohhla.com/,public archive; bulk access conditions to verify,historical rap lyrics,2,Check access and edition coverage

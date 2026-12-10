@@ -1,0 +1,7 @@
+private_work/
+private_data/
+lyrics_private.jsonl
+*.private.csv
+.env
+__pycache__/
+.venv/
