@@ -1,0 +1,20 @@
+# My Name Is What? My Name Is Who? — Corpus v0.5
+Target: Digital Scholarship in the Humanities. Documentary audit, not a validated text corpus. 787 candidate records, 30 artists; 54 targeted additions, 152 new documentary evidence rows affecting 92 tracks (70 inherited + 22 newly inventoried). Zero full lyrics obtained or definitive segment labels produced.
+
+## Start here
+- `tracks.csv`: stable IDs, cumulative inventory; `new_tracks_v05.csv`: targeted additions only. Eight same-title records flagged, not deduplicated blindly (different recordings/editions possible).
+- `evidence_v05.csv`: separate recording/project-level evidence axes. Credit names are not verified lyric authors at verse level. T.I. distributor and MusicBrainz disagree on credit roles; preserve both. Shock G group voices need segmentation. Tech N9ne act membership confirmed by artist interview, but frequent guests. Lil Uzi Vert act structure is reported by critics; bonus tracks disputed; keep outside primary pilot. Ghostface 2015: label identifies RZA as narrator and Raekwon as Lester Kane; avoid blanket Tony Starks assignment.
+- `pilot_queue.csv`: first wave same project; second wave same/near year. These are candidates, not gold. `annotation_queue.csv`: review fields for the whole manifest. `segment_seeds.csv` and `new_segment_evidence.csv` are inherited, not line-aligned. `duplicate_review.csv`, `coverage_v05.csv`, `audit_summary.json` provide audit counts.
+- `access_sources.csv`: six concrete acquisition routes. `data_request.txt`: unsent request to corresponding authors of Park et al. (2026), who explicitly offer raw lyrics upon reasonable request. No API credentials, raw text access or authorization obtained. Direct network access from runtime failed. No full lyrics redistributed.
+
+## Local text ingestion
+Run `python match_local.py authorized_lyrics.csv --out private_work` on an authorized local CSV with columns artist,title,lyrics (optional album,year,id). Use `--write-private-text` only for local permitted text processing. Match candidates must be checked for edition, duplicated recording, performer, authorship, vocal mode and persona. Keep private_work outside publication repository. For line alignment use the existing `annotations_template.csv`; record source text ID and exact line ranges. Do not treat source line breaks as musical bars automatically. `pilot.py` accepts validated text, not the raw match results. Use the same-song group for split/bootstraps. Existing scripts are inherited; tests use synthetic text only.
+
+## Stop rules
+Screen the first wave first, then matched-year cases. Require at least four distinct recordings and 500 retained rap tokens per identity for a provisional pilot (not a statistical power guarantee). Aim for eight recordings and 1500+ tokens when available. Exclude samples, guest verses, non-rap, unresolved identity in primary comparisons; keep ambiguous cases for sensitivity. Repeated-persona longitudinal comparisons need both identities represented in each period; same-year pairs do not by themselves establish career maturation. Separate author credit from persona context and actual speaker. Do not annotate from features used to measure style. Never choose artists based on observed stylometric separation. Two reviewers needed for difficult segments; nothing here is dual-reviewed.
+
+## Build
+`build_v05.py` and `finalize_v05.py` document the transformation from v0.4. The build references the prior version in /mnt/data and is not required for using the delivered manifest. Source lists inherited in sources_v03/v04.csv. Additional sources are in the individual evidence rows and track provenance. No recording audio inspected. No new empirical stylometric results.
+
+## Data availability
+The Park et al. (2026) source covers releases through 2016, not the full project period. Newer lyrics require separate authorised access. This public repository contains metadata, annotations and code only; keep raw lyrics and private working files out of version control.
