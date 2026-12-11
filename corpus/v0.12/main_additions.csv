@@ -1,0 +1,9 @@
+design,artist,persona,track_id,title,release,year,sha256,n_segments,n_tokens,origin
+v07_extended,MF DOOM,MF DOOM,T0090,Vomitspit,MM..FOOD,2004,832dd09a5dec0ff8623a234c2208492754fce1975f712f61308b9d2dd5123955,1,392,v12_prior_candidate_extension
+v07_extended,MF DOOM,Viktor Vaughn,T0391,Fancy Clown,Madvillainy,2004,d4cf27cd17bac5c71ff5a3f345e5731d82b5f71eabc700d992442f1b2208482d,2,296,v12_prior_candidate_extension
+project_proxy,Gunna,Gunna,T0688,Yao Ming,Drip or Drown 2,2019,cdb5cc3844a56f803be1a1cb35f426990c0f740723ec75ad8b5cd13fd12c032c,1,283,v12_prior_candidate_extension
+project_proxy,Gunna,Gunna,T0696,Out the Hood,Drip or Drown 2,2019,a6880a1b04f8fdb974bc42d194f10067da9824e5ff68898fe42efc99eb7c87cc,2,193,v12_prior_candidate_extension
+project_proxy,Gunna,Gunna,T0690,Derek Fisher,Drip or Drown 2,2019,c892d5e0807e47dbffb32ccd817bfff4e24fcb10662b7d8a73e102196d8cf886,1,168,v12_prior_candidate_extension
+project_proxy,Gunna,Wunna,T0667,MOTW,WUNNA,2020,c1bd6b287e27953b2d910937344abb73b219293293c6c2c1089e6d5a354e62bb,2,428,v12_prior_candidate_extension
+project_proxy,Gunna,Wunna,T0671,Skybox,WUNNA,2020,b45bdc4bc7633364cbba5dd93694f0d9e7f76a4f5e12cc4b8e3f43fc4f8ad243,2,392,v12_prior_candidate_extension
+project_proxy,Gunna,Wunna,T0668,Feigning,WUNNA,2020,dd84f38e0a6696602b7da529a5386622cd8742e840b795e0e3656b7a23e5823d,2,256,v12_prior_candidate_extension

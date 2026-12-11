@@ -1,0 +1,51 @@
+design,artist,persona,track_id,title,release,year,sha256,n_segments,n_tokens
+rico_project_auxiliary,Rico Nasty,Tacobella (project context),T0652,Once Upon a Time,Tales of Tacobella,2017,a275cb033311d2cc39d0577d9417f45cb618d1a76d57ec49442cf23c1d8fc9f3,1,212
+rico_project_auxiliary,Rico Nasty,Tacobella (project context),T0653,Mad at Me,Tales of Tacobella,2017,7f73bcf2cd15ebedc83655cded2a354a246acdb572d700a8ff800d3bd545ae79,1,204
+rico_project_auxiliary,Rico Nasty,Tacobella (project context),T0654,Block List,Tales of Tacobella,2017,5dfaa3a9f6c0aa0f1c193fee6c052463173ca2a22e82a5266ab612a31f889fd8,2,242
+rico_project_auxiliary,Rico Nasty,Tacobella (project context),T0656,Glo Bottles,Tales of Tacobella,2017,dc6da225761c4a8b11722d3aad438231cae6bc29818ada363e8fe93a27c9d89e,2,193
+rico_project_auxiliary,Rico Nasty,Nasty (project context; mixed),T0814,Bitch I'm Nasty,Nasty,2018,fcb851bd4bf88ecfe1d1ce8acd30df648ba03301c0cbe74e37a466fea3631bde,1,219
+rico_project_auxiliary,Rico Nasty,Nasty (project context; mixed),T0815,Countin' Up,Nasty,2018,451765c3b63fe18555c7c938e1428289a7093984cdf55dd3db980cda6359174e,2,349
+rico_project_auxiliary,Rico Nasty,Nasty (project context; mixed),T0817,Rage,Nasty,2018,76f300a3dad0b00e970fb37d0311e04f88dc74f285bdcba2d6b254aed349e64a,2,214
+rico_project_auxiliary,Rico Nasty,Nasty (project context; mixed),T0818,Smack a Bitch,Nasty,2018,1dbf787914fceb273b83299f6eb1c64c8a9e469e75e406198f67f5457721ebd2,2,269
+redman_series_auxiliary,Redman,Sooperman Luva (series context),T0424,Soopaman Luva 3,Muddy Waters,1996,a6fe91a05902d6e9531fcea3e61db9b3f61ba073e41ddf9d1e2a53ffaee0d8d7,1,488
+redman_series_auxiliary,Redman,Sooperman Luva (series context),T0425,Soopaman Luva 5 (Part I),Malpractice,2001,df31964474b09fc74f28cd7e6f36b7ef06109c5b664867254d275c3b8269965a,1,282
+redman_series_auxiliary,Redman,Sooperman Luva (series context),T0771,Soopaman Lova IV,Doc's Da Name 2000,1998,038ab8fe186662f2b2c19d7f269961711007abfac03bab138159bae0eaccfdef,1,124
+redman_series_auxiliary,Redman,Redman (comparison context),T0809,Rated R,Whut? Thee Album,1992,dbccadbbf60eaab624e8db53fb4a69795787288849e1de9cf142bcb7de86f4a7,1,257
+redman_series_auxiliary,Redman,Redman (comparison context),T0810,Jam 4 U,Whut? Thee Album,1992,3f0cb2fce0184f3641a2f3062c1d33b4aea098121dbca9b38948ed8453aa9000,2,405
+redman_series_auxiliary,Redman,Redman (comparison context),T0811,Blow Your Mind,Whut? Thee Album,1992,ba2041502dce3ee1ada3988b338dba65e769d672d2a16b49d1f1fe752df5969d,3,509
+redman_series_auxiliary,Redman,Redman (comparison context),T0812,Watch Yo Nuggets,Whut? Thee Album,1992,eab24da2a0db6bdfc833470124941a75876cdfcdffcf689b8f69f6c908e82977,1,240
+makaveli_release_proxy,2Pac,Makaveli (release credit),T0453,Bomb First (My Second Reply),The Don Killuminati: The 7 Day Theory,1996,8888a0ca0c3c1970cf7626c2761c0208f62852928cab274a6300cf3a345c8de5,1,301
+makaveli_release_proxy,2Pac,Makaveli (release credit),T0455,Toss It Up,The Don Killuminati: The 7 Day Theory,1996,e3ef7c773e4972c0cd09409864bda107f9b726ef25c9385bc8cf5c475296eaa5,2,308
+makaveli_release_proxy,2Pac,Makaveli (release credit),T0457,Blasphemy,The Don Killuminati: The 7 Day Theory,1996,a12cbc19a4f2dd597864979860dc7437b662a680076c38f592383d0cd5714248,3,569
+makaveli_release_proxy,2Pac,Makaveli (release credit),T0463,Hold Ya Head,The Don Killuminati: The 7 Day Theory,1996,d48ad113e2a67c9095d0fc24650935c6478135df5a728113ffc10dce50fc2768,3,448
+makaveli_release_proxy,2Pac,2Pac (release credit),T0829,Ambitionz az a Ridah,All Eyez on Me,1996,d1cac866640e873a85eaa16fc85e7a2c5b9912126823ef7f40fe0a7c95f78781,3,737
+makaveli_release_proxy,2Pac,2Pac (release credit),T0831,2 of Amerikaz Most Wanted,All Eyez on Me,1996,30d2817db9f3b20686b4e12e99c9dc7d8e86d79357bd64acb667eb1a7510da75,5,324
+makaveli_release_proxy,2Pac,2Pac (release credit),T0832,I Ain’t Mad at Cha,All Eyez on Me,1996,14d60dcc716c14bbbfa0b535a0806d111bf66372122ee7d3ef1902bc889fdd93,3,693
+makaveli_release_proxy,2Pac,2Pac (release credit),T0833,All Eyez on Me,All Eyez on Me,1996,7faa64a4556d3f0c2dc8b09e312fbb53fa837f3ebde9544221dd45381b125696,2,420
+genre_confounded_auxiliary,Nicki Minaj,Nicki (pop-mode proxy),T0572,Starships,Pink Friday: Roman Reloaded,2012,91e2a20b583df36e5786d5b192e479353659ff54989ef9a396d12c9c056bdaf8,2,149
+genre_confounded_auxiliary,Nicki Minaj,Nicki (pop-mode proxy),T0573,Pound the Alarm,Pink Friday: Roman Reloaded,2012,352862f14729351f793d36d878d2799141af6381768cd40be923d81c578205e9,2,139
+genre_confounded_auxiliary,Nicki Minaj,Nicki (pop-mode proxy),T0575,Automatic,Pink Friday: Roman Reloaded,2012,3338dd146a58a3b6a9da3f385ecbd83f43f55db1ccde8aa733f7b7779441ae46,2,117
+genre_confounded_auxiliary,Nicki Minaj,Nicki (pop-mode proxy),T0578,Young Forever,Pink Friday: Roman Reloaded,2012,5061a0121e6719fbb43a3275e10c2a106f59a5914b4cb2ee25e5a9b111a06e72,2,101
+genre_confounded_auxiliary,Nicki Minaj,Roman Zolanski,T0563,Roman Holiday,Pink Friday: Roman Reloaded,2012,e94b573872c974380af8da8ad173799b093da930cbbf5fb9df953765254a3a4e,1,126
+genre_confounded_auxiliary,Nicki Minaj,Roman Zolanski,T0568,Roman Reloaded,Pink Friday: Roman Reloaded,2012,30330daf8a43304faa1fc436170e655acd4ef3fbea8627761f0d15a4cc2cdc5e,4,263
+genre_confounded_auxiliary,Nicki Minaj,Roman Zolanski,T0582,Roman's Revenge,Pink Friday,2010,3a3f2f15180e42ffc350aefbd836cdb8f0305dc27a7b1f8ddc716076701a6b42,2,325
+genre_confounded_auxiliary,Nicki Minaj,Roman Zolanski,T0583,Roman in Moscow,Non-album single,2011,61532152957209d99747649565fb92b1a90a0eac159d731f0b0e0818c493cb50,3,249
+yachty_small_mode_sensitive,Lil Yachty,Lil Boat,T0612,Intro,Lil Boat,2016,b9590562370dd6c08b5ad04ef7f1996212513014b0fac567111e09e41adac3ed,1,254
+yachty_small_mode_sensitive,Lil Yachty,Lil Boat,T0615,Not My Bro,Lil Boat,2016,42b1202d502066c227ba5352e1f2256ed226ae1a1e8df0f694e97543513fc840,2,212
+yachty_small_mode_sensitive,Lil Yachty,"Lil Yachty (credit, persona uncertain)",T0613,Wanna Be Us,Lil Boat,2016,5ad06bb9fe28f3c1391c41a4a067fc76c1b59993b37263c79895fad2e0550ccb,1,121
+yachty_small_mode_sensitive,Lil Yachty,"Lil Yachty (credit, persona uncertain)",T0618,Up Next 2,Lil Boat,2016,8ded2d005df28ef2bc76b7df71bfad3d2c6439034dc934dbd5347974d3945c17,2,230
+redman_series_auxiliary,Redman,Sooperman Luva (series context),T0773,Soopaman Luva 6,Red Gone Wild: Thee Album,2007,169c69182dd76bf8e453c6f9cce819107f5050a5faa274fb8c4b54223380b74d,5,344
+rico_project_auxiliary,Rico Nasty,Tacobella (project context),T0658,Do What It Do,Tales of Tacobella,2017,676acf1ef2cc6b91c3ab8b2e4d2dd16c1dd34e29be3122b296e0fc2e07eeffd8,2,440
+rico_project_auxiliary,Rico Nasty,Nasty (project context; mixed),T0819,Life Back,Nasty,2018,90abd23c37b1d89e6a9b952e1e623f8404874e82a2730734348a1ede6ae32e99,2,162
+yachty_small_mode_sensitive,Lil Yachty,Lil Boat,T0616,Interlude,Lil Boat,2016,7a2e5ba632139d8138a0f9d0a4e47642f7eba09af9dbd6761723c121d2774196,1,234
+yachty_small_mode_sensitive,Lil Yachty,Lil Boat,T0828,X Men,Teenage Emotions,2017,60b8602b239f3e82cdc358f118bc7f1a96c53d5af8b7671ba0d4d6f7262b2aca,2,383
+yachty_small_mode_sensitive,Lil Yachty,"Lil Yachty (credit, persona uncertain)",T0614,Minnesota,Lil Boat,2016,a4537cd3f4d35d90455750d9b4d6631db396ada3beb278ecd015aaa224930a69,1,184
+yachty_small_mode_sensitive,Lil Yachty,"Lil Yachty (credit, persona uncertain)",T0620,One Night,Lil Boat,2016,edfe5fc54170704b2714de85d5046fe11e48e30cdee559b634a0018338a91448,2,297
+ghostface_story_phase,Ghostface Killah,Tony Starks (pre-transformation candidate),T0429,I Declare War,Twelve Reasons to Die,2013,d8ed15120461c5ff5593a62b7d307ead942577666bc8646e22476f221540dfcc,1,148
+ghostface_story_phase,Ghostface Killah,Tony Starks (pre-transformation candidate),T0430,Blood on the Cobblestones,Twelve Reasons to Die,2013,f0790da952d28bc301a056e891d19edd2e024ac31c2435ac4a2b0ef64caf9aaf,1,126
+ghostface_story_phase,Ghostface Killah,Tony Starks (pre-transformation candidate),T0431,The Center of Attraction,Twelve Reasons to Die,2013,77ebe198b647fd9d5eb4aad3248d9a1d151ef0690f343e2b958c6053039e8219,2,233
+ghostface_story_phase,Ghostface Killah,Tony Starks (pre-transformation candidate),T0432,Enemies All Around Me,Twelve Reasons to Die,2013,4a23517d21b4287e73ef0c7a18378a21941fcd23dd36f1133f3cdf1e9d0a7afe,2,164
+ghostface_story_phase,Ghostface Killah,Ghostface (post-transformation candidate),T0434,Rise of the Ghostface Killah,Twelve Reasons to Die,2013,3a8f2a8389ca041b5f75068616a0fa1c98e4d6848a86ca6739f7fa805b05edc9,2,280
+ghostface_story_phase,Ghostface Killah,Ghostface (post-transformation candidate),T0436,Murder Spree,Twelve Reasons to Die,2013,ede44e596f87bb441c67a09466c3567bf04c1bcc487a4997acbfada68fc38e06,2,152
+ghostface_story_phase,Ghostface Killah,Ghostface (post-transformation candidate),T0435,Revenge Is Sweet,Twelve Reasons to Die,2013,0eebc25f23bbf213745d16a770b214f4ee2692a6bb24cf90e9902b3b68fda186,1,169
+ghostface_story_phase,Ghostface Killah,Ghostface (post-transformation candidate),T0437,The Sure Shot (Parts 1 and 2),Twelve Reasons to Die,2013,66138cee8ff772a5cff488f8534d44aeea4d83e72035cfc3622f3fc93854bf06,1,246

@@ -1,0 +1,50 @@
+sample,artist,persona,tracks,tokens
+auxiliary,2Pac,2Pac (release credit),4,2174
+auxiliary,2Pac,Makaveli (release credit),4,1626
+auxiliary,Ghostface Killah,Ghostface (post-transformation candidate),4,847
+auxiliary,Ghostface Killah,Tony Starks (pre-transformation candidate),4,671
+auxiliary,Lil Yachty,Lil Boat,4,1083
+auxiliary,Lil Yachty,"Lil Yachty (credit, persona uncertain)",4,832
+auxiliary,Nicki Minaj,Nicki (pop-mode proxy),4,506
+auxiliary,Nicki Minaj,Roman Zolanski,4,963
+auxiliary,Redman,Redman (comparison context),4,1411
+auxiliary,Redman,Sooperman Luva (series context),4,1238
+auxiliary,Rico Nasty,Nasty (project context; mixed),5,1213
+auxiliary,Rico Nasty,Tacobella (project context),5,1291
+main,Aesop Rock,Aesop Rock,4,2093
+main,Aesop Rock,Bazooka Tooth,4,2006
+main,B.o.B,B.o.B,5,854
+main,B.o.B,Bobby Ray,5,941
+main,Del the Funky Homosapien,Del,6,2716
+main,Del the Funky Homosapien,Deltron Zero,6,2341
+main,Denzel Curry,32 Zel (project context),7,1893
+main,Denzel Curry,Denzel Curry (no alter ego project),7,1948
+main,Eminem,Marshall Mathers,4,2316
+main,Eminem,Slim Shady,4,2058
+main,Gunna,Gunna,15,4205
+main,Gunna,Wunna,15,4314
+main,Kool Keith,Black Elvis,7,3174
+main,Kool Keith,Dr. Dooom,7,2798
+main,Kool Keith,Dr. Octagon,7,2172
+main,Lil Uzi Vert,Baby Pluto,4,1675
+main,Lil Uzi Vert,Lil Uzi Vert,4,1125
+main,Lil Uzi Vert,Renji,4,1333
+main,Logic,Bobby Tarantino,10,3158
+main,Logic,Young Sinatra,10,5907
+main,MF DOOM,MF DOOM,13,5937
+main,MF DOOM,Viktor Vaughn,13,5785
+main,Mac Miller,Delusional Thomas,10,2603
+main,Mac Miller,Mac Miller,10,3450
+main,Madlib,Madlib,4,672
+main,Madlib,Quasimoto,4,734
+main,Megan Thee Stallion,Hot Girl Meg,9,2485
+main,Megan Thee Stallion,Suga,9,2538
+main,Megan Thee Stallion,Tina Snow,9,3888
+main,RZA,Bobby Digital (project context),4,1288
+main,RZA,RZA (contextual comparator),4,1075
+main,Shock G,Humpty Hump,6,1448
+main,Shock G,Shock G,6,1631
+main,T.I.,T.I.,6,2177
+main,T.I.,T.I.P.,6,2304
+main,Tech N9ne,G,6,1937
+main,Tech N9ne,King,6,2007

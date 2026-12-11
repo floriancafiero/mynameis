@@ -1,0 +1,3 @@
+# Corpus checkpoints
+
+[v0.12](v0.12/) contains the 310 selected transcriptions (`selected_recordings.jsonl.gz`, UTF-8 gzip JSONL), the exact recovered release metadata and annotation candidates. Publication of the selected data was explicitly authorized by the researcher. Historical README statements describe the original archive creation, not the current repository state. [v0.13](v0.13/) extends candidate sections for J. Cole and Tyler; neither is promoted to the balanced sample. Earlier versions and unselected source archives are required to rerun the original expansion scripts; the complete local reproduction bundle is maintained separately. No stylometry yet.

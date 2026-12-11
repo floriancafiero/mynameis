@@ -1,0 +1,27 @@
+track_id,artist,title,source_id,sha256,persona,section,start_line,end_line,n_tokens,exact_repeat,eligibility
+T0116,"Tyler, the Creator",Goblin,49610,7983805bc3dd58e4ec2d252b51e416b1d24c1e49e8701f8d4d7e44b93dc5fc1b,Dr. TC,Intro,2,3,43,False,named_dialogue_candidate_not_balanced
+T0116,"Tyler, the Creator",Goblin,49610,7983805bc3dd58e4ec2d252b51e416b1d24c1e49e8701f8d4d7e44b93dc5fc1b,Dr. TC,Outro,120,120,14,False,named_dialogue_candidate_not_balanced
+T0118,"Tyler, the Creator",Golden,49619,bd816a03b0e720ca5037859c7d2a38e9c4ccb285477bb5273d55dc314de0ea35,Dr. TC,Intro,2,4,24,False,named_dialogue_candidate_not_balanced
+T0335,"Tyler, the Creator",Bastard,2093,d1ba9ad551649b74a669884e8d701a6f4c188b98ee26e8ba73296f566befb998,Dr. TC,Interlude,96,98,19,False,named_dialogue_candidate_not_balanced
+T0335,"Tyler, the Creator",Bastard,2093,d1ba9ad551649b74a669884e8d701a6f4c188b98ee26e8ba73296f566befb998,Dr. TC,Outro,118,120,18,False,named_dialogue_candidate_not_balanced
+T0349,"Tyler, the Creator",Inglorious,4681,c845fb9d1682e42cc12545ceeab80ddef7a18c70e40a1e2b7e86dabf6d83ca72,Dr. TC,Intro,2,6,28,False,named_dialogue_candidate_not_balanced
+T0353,"Tyler, the Creator",Nightmare,49613,2b1ddc3dc2046e1014e5960a4bcac7d06294f2e9bc1a9e7b0a73b1b85bb1db32,Dr. TC,Intro,2,4,13,False,named_dialogue_candidate_not_balanced
+T0353,"Tyler, the Creator",Nightmare,49613,2b1ddc3dc2046e1014e5960a4bcac7d06294f2e9bc1a9e7b0a73b1b85bb1db32,Dr. TC,Interlude,53,54,12,False,named_dialogue_candidate_not_balanced
+T0354,"Tyler, the Creator",Tron Cat,49568,93bb11a18864ee911a1b594820f02bf545f085a21c87aedae7b68d7de899456c,Dr. TC,Outro,78,82,31,False,named_dialogue_candidate_not_balanced
+T0360,"Tyler, the Creator",Window,49617,7210ba9715e290abd2a8ac1c557fc17056acc3cef2756fcddc045945fd50c861,Dr. TC,Intro,2,7,57,False,named_dialogue_candidate_not_balanced
+T0378,"Tyler, the Creator",Lone,133420,d93e9846954f2d1eb0ed9c1c32e6b45bf77948243ed6bf2a3c58f62005a97559,Dr. TC,Intro,2,3,35,False,named_dialogue_candidate_not_balanced
+T0663,J. Cole,The Cut Off,3660085,4e121794f8e3acd27c74cfce3732f184c7491f98c983244bc3f93e1602932c3d,kiLL edward,Intro,2,11,61,False,paired_exploratory_not_balanced
+T0663,J. Cole,The Cut Off,3660085,4e121794f8e3acd27c74cfce3732f184c7491f98c983244bc3f93e1602932c3d,kiLL edward,Chorus,13,28,82,False,paired_exploratory_not_balanced
+T0663,J. Cole,The Cut Off,3660085,4e121794f8e3acd27c74cfce3732f184c7491f98c983244bc3f93e1602932c3d,J. Cole,Verse,30,50,218,False,paired_exploratory_not_balanced
+T0663,J. Cole,The Cut Off,3660085,4e121794f8e3acd27c74cfce3732f184c7491f98c983244bc3f93e1602932c3d,kiLL edward,Pre-Chorus,52,55,35,False,paired_exploratory_not_balanced
+T0663,J. Cole,The Cut Off,3660085,4e121794f8e3acd27c74cfce3732f184c7491f98c983244bc3f93e1602932c3d,kiLL edward,Chorus,57,73,82,True,paired_exploratory_not_balanced
+T0663,J. Cole,The Cut Off,3660085,4e121794f8e3acd27c74cfce3732f184c7491f98c983244bc3f93e1602932c3d,kiLL edward,Bridge,75,80,39,False,paired_exploratory_not_balanced
+T0663,J. Cole,The Cut Off,3660085,4e121794f8e3acd27c74cfce3732f184c7491f98c983244bc3f93e1602932c3d,kiLL edward,Pre-Chorus,82,86,35,True,paired_exploratory_not_balanced
+T0663,J. Cole,The Cut Off,3660085,4e121794f8e3acd27c74cfce3732f184c7491f98c983244bc3f93e1602932c3d,kiLL edward,Chorus,88,103,82,True,paired_exploratory_not_balanced
+T0664,J. Cole,FRIENDS,3660086,eefb25dbee8dce742aa3bf7dafcdb072a8a1b4b6e01790281a6e777d56041a47,J. Cole,Intro,2,10,48,False,paired_exploratory_not_balanced
+T0664,J. Cole,FRIENDS,3660086,eefb25dbee8dce742aa3bf7dafcdb072a8a1b4b6e01790281a6e777d56041a47,kiLL edward,Chorus,12,20,48,False,paired_exploratory_not_balanced
+T0664,J. Cole,FRIENDS,3660086,eefb25dbee8dce742aa3bf7dafcdb072a8a1b4b6e01790281a6e777d56041a47,J. Cole,Bridge,22,37,74,False,paired_exploratory_not_balanced
+T0664,J. Cole,FRIENDS,3660086,eefb25dbee8dce742aa3bf7dafcdb072a8a1b4b6e01790281a6e777d56041a47,J. Cole,Verse,39,79,412,False,paired_exploratory_not_balanced
+T0664,J. Cole,FRIENDS,3660086,eefb25dbee8dce742aa3bf7dafcdb072a8a1b4b6e01790281a6e777d56041a47,J. Cole,Pre-Chorus,81,85,20,False,paired_exploratory_not_balanced
+T0664,J. Cole,FRIENDS,3660086,eefb25dbee8dce742aa3bf7dafcdb072a8a1b4b6e01790281a6e777d56041a47,kiLL edward,Chorus,87,95,48,True,paired_exploratory_not_balanced
+T0664,J. Cole,FRIENDS,3660086,eefb25dbee8dce742aa3bf7dafcdb072a8a1b4b6e01790281a6e777d56041a47,J. Cole,Outro,97,104,48,False,paired_exploratory_not_balanced

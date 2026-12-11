@@ -1,0 +1,19 @@
+design,artist,persona,track_id,title,release,year,sha256,n_segments,n_tokens
+eminem_2024_biographical,Eminem,Marshall Mathers (biographical voice candidate),T0287,Temporary,The Death of Slim Shady (Coup de Grâce),2024,a6c1903d3870090dff28e7427ad3969684142ea905a03fe9384063e9ef4ec913,4,306
+eminem_2024_biographical,Eminem,Marshall Mathers (biographical voice candidate),T0291,Somebody Save Me,The Death of Slim Shady (Coup de Grâce),2024,90270b52bae65702df5009fd298bb634f0184d29a32c2ce6279685d2363775cb,5,319
+eminem_2024_paired,Eminem,Marshall Mathers,T0285,Guilty Conscience 2,The Death of Slim Shady (Coup de Grâce),2024,e94e077d02c4303a6c8e411a330ac7fc2bd0a7d48cf8228f513033206d6c22c4,24,167
+eminem_2024_paired,Eminem,Slim Shady,T0285,Guilty Conscience 2,The Death of Slim Shady (Coup de Grâce),2024,e94e077d02c4303a6c8e411a330ac7fc2bd0a7d48cf8228f513033206d6c22c4,29,226
+ghostface_story_phase,Ghostface Killah,Ghostface (post-transformation candidate),T0435,Revenge Is Sweet,Twelve Reasons to Die,2013,0eebc25f23bbf213745d16a770b214f4ee2692a6bb24cf90e9902b3b68fda186,1,169
+ghostface_story_phase,Ghostface Killah,Ghostface (post-transformation candidate),T0437,The Sure Shot (Parts 1 and 2),Twelve Reasons to Die,2013,66138cee8ff772a5cff488f8534d44aeea4d83e72035cfc3622f3fc93854bf06,1,246
+ghostface_story_phase,Ghostface Killah,Tony Starks (pre-transformation candidate),T0427,Beware of the Stare,Twelve Reasons to Die,2013,8472b2413f40c0754c45dc9c357c409af96b1e4198655e7390c98770b422f79b,2,234
+ghostface_story_phase,Ghostface Killah,Tony Starks (pre-transformation candidate),T0428,Rise of the Black Suits,Twelve Reasons to Die,2013,27b69fedeec495a26283e8515191e50b2175ff4af97a629f33811ffaa7fa823c,2,300
+nicki_rap_comparator,Nicki Minaj,Nicki (rap comparator; role unresolved),T0565,I Am Your Leader,Pink Friday: Roman Reloaded,2012,5589c58778fa42c36b0e071d19100f240093f45a08aa42e8c99cd767b08c9c0e,2,235
+nicki_rap_comparator,Nicki Minaj,Nicki (rap comparator; role unresolved),T0566,Beez in the Trap,Pink Friday: Roman Reloaded,2012,ffc94664e98d07c7758734d31656b15959367ff944bbe8c7e4e32c9676da2547,2,162
+nicki_rap_comparator,Nicki Minaj,Nicki (rap comparator; role unresolved),T0567,HOV Lane,Pink Friday: Roman Reloaded,2012,349a4f274077694b0188a1bcf98bbd128aa91c606b4b872b9df5856963243beb,2,231
+nicki_rap_comparator,Nicki Minaj,Nicki (rap comparator; role unresolved),T0569,Champion,Pink Friday: Roman Reloaded,2012,a267622a0ba455c7829404f81e000da7258ead7ff9384294a830890b33a36b6d,1,126
+nicki_rap_comparator,Nicki Minaj,Nicki (rap comparator; role unresolved),T0571,Sex in the Lounge,Pink Friday: Roman Reloaded,2012,f1451937185f793a7a59dd38c01329bb656ffe563c7ee81a2b90915010f43fb7,1,101
+nicki_roman_candidate,Nicki Minaj,Roman Zolanski (critical attribution),T0581,Stupid Hoe,Pink Friday: Roman Reloaded,2012,d4e915ed5f47508fcfd1f6e30b075193d7c06673a53c80f73fa0fa9aef0aec7a,3,96
+redman_series_auxiliary,Redman,Sooperman Luva (series context),T0773,Soopaman Luva 6,Red Gone Wild: Thee Album,2007,169c69182dd76bf8e453c6f9cce819107f5050a5faa274fb8c4b54223380b74d,5,344
+tech_three_act_alternative,Tech N9ne,Clown,T0528,I Get It Now,The Storm,2016,9bc737be8c48db72425bf3c239f0f3e79ca48e043b74148069970658c3435774,2,388
+yachty_small_mode_sensitive,Lil Yachty,"Lil Yachty (credit, persona uncertain)",T0614,Minnesota,Lil Boat,2016,a4537cd3f4d35d90455750d9b4d6631db396ada3beb278ecd015aaa224930a69,1,184
+yachty_small_mode_sensitive,Lil Yachty,"Lil Yachty (credit, persona uncertain)",T0620,One Night,Lil Boat,2016,edfe5fc54170704b2714de85d5046fe11e48e30cdee559b634a0018338a91448,2,297
