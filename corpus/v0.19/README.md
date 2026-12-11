@@ -1,0 +1,11 @@
+# v0.19 — integration of v0.18 recovery (corpus only)
+
+15/15 targets returned candidates, 135 rows, 53 distinct exact text hashes. All hashes recomputed. None of the 135 rows shares an exact hash or NFKC/casefold/apostrophe-normalized word-token sequence with the 1970 old source records. One manually reviewed album-matching transcript chosen per target, with exact source ID and hash. Selected variants are provisional, not verified against audio. Variant audit compares token sequence agreement, not stylometric signal; low-agreement alternatives remain archived.
+
+42 candidate segments, 4627 regex word tokens, including inline ad-libs or quoted words where present. Lucy: conservative explicit self-identification in Alright and quoted speech in For Sale?; latter narrator candidate requires vocal verification. DMX: hypothesized four-line alternations in Stop Being Greedy, separate contrast, NOT Damien. Nas: isolate guest verse only; Verbal Intercourse uses conventional spelling version cross-checked against named verse in source 16604738 (whose eye dialect is not selected). Eye for an Eye and Escobar '97 explicit self-identification. Five Illmatic comparators are period-defined, not proof of distinct personas. Halftime was originally released in 1992, included on Illmatic in 1994. Four pre-Scarlet comparators; Scarlet itself remains unassigned. No stylometry, no promotion of balanced corpus (260+50 unchanged).
+
+Nas candidate comparison: five pre-Escobar recordings (2546 tokens) vs five Escobar candidates (654 tokens), including two stronger v0.16 assignments (T0443, T0446). Suspect and Live Nigga Rap remain in the lower-confidence queue. Track count balance is not token balance; period/album/collaboration confounds, audio and writing credit checks remain. No automatic inclusion.
+
+Sources: https://universalmusic.fr/artistes/20000276202 ; https://www.xxlmag.com/nas-the-biography-originally-published-february-1999/ ; https://podscripts.co/podcasts/dissect/s1e10-for-sale-by-kendrick-lamar ; https://time.com/5952926/dmx-legacy-hip-hop/ .
+
+The private researcher bundle contains the full variant audit, selected inventory, combined Nas candidate comparison, and script. Original v0.18 recovery remains separate. GitHub stores offsets and hashes, not the new raw lyrics.
