@@ -1,0 +1,107 @@
+% Target: Digital Scholarship in the Humanities (Oxford University Press).
+% Draft: introduction only; no empirical findings are asserted.
+% Official OUP class: https://ctan.org/pkg/oup-authoring-template
+\documentclass[numsec,webpdf,modern,medium]{oup-authoring-template}
+\newcommand{\societylogo}{}
+\begin{document}
+\journaltitle{Digital Scholarship in the Humanities}
+\appnotes{Original Article}
+\firstpage{1}
+
+\title[The stylistic autonomy of hip-hop personae]{My Name Is What? My Name Is Who? The Stylistic Autonomy of Hip-Hop Personae}
+\author[1,2,3]{Florian Cafiero}
+\address[1]{\orgdiv{Laboratoire de recherche de l'EPITA (LRE)}, \orgname{EPITA}, \orgaddress{\country{France}}}
+\address[2]{\orgdiv{Centre Jean-Mabillon}, \orgname{\'Ecole nationale des chartes--PSL}, \orgaddress{\country{France}}}
+\address[3]{\orgdiv{Centre for Digital Humanities and Multilateralism}, \orgname{Geneva Graduate Institute}, \orgaddress{\country{Switzerland}}}
+% Confirm affiliations, corresponding author, and author contributions before submission.
+
+\abstract{
+\textbf{Purpose:} Hip-hop artists construct alternative artistic identities through names, visual presentation, fictional worlds, and distinctive modes of expression. This study asks when the creation of a persona also entails the creation of a recognizably different textual style.
+\textbf{Design/methodology/approach:} A comparative corpus of independently documented, recurring personae is being assembled. The proposed analysis relates within-persona coherence and between-persona differentiation to stylistic variation within and between artists, accounting for chronology and production context.
+\textbf{Findings:} To be completed after corpus validation and empirical analysis.
+\textbf{Originality:} The study distinguishes nominal and visual, narrative, and textual stylistic resources for persona construction without assuming that they coincide.
+\textbf{Contribution to the field of Digital Humanities:} It extends computational research on fictional voices and heteronymy to the comparative study of a recurring practice in popular culture.
+}
+\keywords{hip-hop, rap lyrics, artistic personae, stylometry, fictional voices, computational literary studies}
+\maketitle
+
+\section{Introduction}
+
+A rapper can adopt another name, appear in a different costume, invent a biography, or write in a different voice. These are familiar resources of artistic reinvention, but they do not necessarily produce the same kind of alternative identity. A mask may change the way a performer is recognized without changing the language of the songs; an elaborate fictional world may be narrated in the artist's usual style; a distinctive manner of writing may emerge without a comparably elaborate fictional apparatus. Hip-hop offers a particularly revealing setting in which to examine these possibilities. The genre's investment in authenticity coexists with a rich tradition of alternative names, recurring characters, and deliberately constructed identities. What does it mean, in such a tradition, to create another artistic self? In particular, when does the creation of a persona also involve the creation of another style?
+
+This article examines the relationship between persona construction and textual stylistic differentiation in hip-hop. Its starting point is that the artistic independence of a persona cannot be inferred from its name, its visual presentation, or its fictional biography alone. We propose to study these resources separately and to investigate how they relate to the linguistic organization of the lyrics. This approach treats stylistic variation not simply as a problem of identifying the origin of a text, but as a means of understanding the different ways in which artists create and sustain alternative identities.
+
+\subsection{Alternative Identities and the Poetics of Hip-Hop}
+
+The multiplication of artistic identities is situated within the history of hip-hop rather than outside its conventions. \citet{rose1994} places the expressive practices of rap in their social and cultural context, including the possibilities for recognition opened up by the adoption of alternative identities. \citet{krims2000} situates identity formation within the musical and poetic organization of rap. In this account, identity is not merely something that a performer brings to a recording: it is also produced through the recording's expressive forms.
+
+The tension between autobiographical authenticity and fictional self-fashioning is central to \citet{hess2005}. His analysis of hip-hop's persona artists connects the fragmentation of identity with resistance to cultural and commercial expectations. The adoption of a mask or another identity can therefore be a creative response to the conditions under which artistic identity is publicly recognized. \citet{bradley2017}, approaching rap as poetry, emphasizes the importance of its verbal craft and narrative resources. Read together, these accounts invite us to regard the alter ego as a practice of artistic invention, not simply as a marketing label or a departure from an authentic self.
+
+More recently, \citet{bunzey2025} have explored the construction of hip-hop personae in relation to intersecting identities and the distance between performance and non-performance identities. Their account also draws attention to the multiple media through which personae are established and to the role of alter egos in developing them. The distinction between relatively thin and thick personae provides a useful point of departure for our inquiry, but distance from the non-performing person is not equivalent to difference in textual style. The relationship between these properties is an empirical question.
+
+\subsection{Three Resources for the Construction of a Persona}
+
+The analysis of alternative identities requires a distinction between the individual performer, the artistic identity enacted in performance, and the character represented in a particular song \citep{auslander2006}. These levels need not coincide. A stage name can designate an enduring public identity, while the first-person narrator of a particular song may be a temporary fictional role. Hip-hop further complicates these distinctions when alternative artistic identities recur across recordings or when several voices appear within the same recording.
+
+We distinguish three resources through which a recurring alternative persona may be established. The first is \emph{nominal and visual differentiation}: names, masks, clothing, iconography, credits, and other signs that publicly identify a performer in a particular capacity. The second is \emph{narrative differentiation}: a recurring fictional biography, world, point of view, or set of relationships through which a persona is sustained across works. The third is \emph{textual stylistic differentiation}: recurring patterns of linguistic expression that distinguish the persona's lyrics from those associated with other identities of the same performer.
+
+These are analytical dimensions rather than exclusive categories or successive stages. A persona can be established through several of them simultaneously. A distinctive name or visual identity can be artistically consequential without a separate textual style, and a narrative identity does not require the abandonment of its creator's linguistic habits. Conversely, textual differentiation can occur without an elaborate visual or fictional apparatus. Our proposal is thus not to rank personae by their completeness, but to investigate the relationship between the resources through which they are made recognizable.
+
+This distinction also informs the constitution of the corpus. Personae must be identified through evidence independent of the stylistic patterns under investigation. A change of name alone is not sufficient to establish a distinct persona, and a fictional speaker confined to one song is not necessarily a recurring artistic identity. At the same time, a persona need not possess a fully elaborated fictional biography to qualify. The analysis concerns recurring, documented artistic identities and their textual realization, rather than a presupposed set of distinct authorial styles.
+
+\subsection{Language as a Resource for Identity Construction}
+
+Sociolinguistic research offers a theoretical basis for understanding why the same individual may produce different styles. Rather than treating style as an invariant individual characteristic, it investigates the social meanings that linguistic choices acquire in particular contexts \citep{coupland2007,eckert2008}. \citet{podesva2007}, for example, examines how voice quality contributes to the construction of a situated persona. Such work directs attention to an individual's repertoire of expressive possibilities rather than to a single, permanently fixed style.
+
+The sociolinguistics of hip-hop makes this perspective particularly relevant to the present study. \citet{alim2002} examines the strategic use of copula variation in the construction of street-conscious identities. \citet{eberhardt2015} compare the language used by Iggy Azalea in her music with her other public speech, situating the resulting contrast within questions of linguistic appropriation and racial privilege. Their study illustrates both the extent to which linguistic styling can contribute to an artistic identity and the importance of interpreting that styling in its social context. A measurable difference between styles is not in itself an explanation of the cultural work that the difference performs.
+
+Recent research also connects stylistic variation to the construction of personae in Chinese hip-hop. \citet{lin2024} examine rhyming practices in relation to the contested meanings of authenticity, while \citet{wang2025} investigates changing personae and style-shifting among Beijing rappers. These studies establish that quantitative approaches to particular linguistic and poetic resources can contribute directly to the interpretation of hip-hop identities. Our question is complementary: whether recurring alternative identities enacted by the same artist develop relatively coherent textual profiles through the combined use of multiple linguistic resources.
+
+This perspective also requires a careful distinction between textual style and performance style. Rap personae can be differentiated through voice quality, timing, gesture, and production, even when their written or transcribed words are similar. The present study focuses on the textual component of this broader phenomenon. Its findings cannot be taken as an exhaustive measurement of persona construction in music.
+
+\subsection{Multiple Voices and the Persistence of Authorial Style}
+
+Computational literary studies have approached a related problem through the differentiation of fictional voices. Stylometry is often used to identify persistent authorial preferences, yet the speech of characters within a single author's work can display systematic differences. \citet{craig2012} examine this relationship in early modern drama, finding that differences between characters coexist with wider patterns of authorial differentiation. \citet{vishnubhotla2019} show that the distinguishability of character voices varies between playwrights, suggesting that the creation of distinctive voices is itself a variable artistic practice.
+
+The comparison of fictional voices across authors and periods is developed further by \citet{sela2024}, who introduce non-parametric measures of character distinctiveness and explore them in a multilingual corpus of drama. This work is particularly relevant to our comparative ambition. It also suggests the importance of considering the functions assigned to characters: a voice may become readily identifiable through a restricted narrative role without necessarily displaying a rich, autonomous linguistic repertoire.
+
+Literary heteronymy provides another point of comparison. Unlike a character whose speech forms part of a larger work, a heteronym can be associated with an extensive body of writing attributed to an alternative fictional identity. \citet{skorinkin2023} investigate the degree to which the literary identities of Fernando Pessoa and Romain Gary depart from their creators' usual styles. Their findings challenge the assumption that the authorial signal must invariably dominate the differentiation of imaginary writers. Recurring rap personae invite a comparable inquiry, although the analogy is not exact: the identity of a recording's performer is not necessarily the identity of its sole lyricist, and a musical persona is produced through more than text alone.
+
+The relationship between register and stylometry offers a further conceptual bridge. \citet{grieve2023} argues that authorial differentiation can reflect systematic preferences in register. In the case of alternative personae, recurrent changes of register may be among the resources through which distinctive voices are produced. This suggests that persona differentiation should be investigated at several levels, distinguishing shifts in subject matter and communicative situation from patterns that recur across different contexts.
+
+\subsection{From Individual Cases to a Comparative Study}
+
+Quantitative studies of rap have already established the feasibility of comparing artists and their expressive practices. \citet{hirjee2010} examine rhyme patterns as stylistic features, and \citet{ohriner2019} develops a corpus-based approach to the rhythmic organization of rap. \citet{werner2022} investigates the stylistic development of Eminem's lyrics over the course of his career. These contributions provide important comparators for our analysis: artistic change over time must not be mistaken for differentiation between simultaneously available personae.
+
+The question left open by the literature reviewed here concerns the relationship between the different resources of persona construction across artists. Research on hip-hop personae has examined their cultural and aesthetic significance; sociolinguistic research has shown how specific linguistic choices contribute to performed identities; and computational literary studies have developed ways of measuring the distinctiveness of fictional voices. Bringing these approaches together enables a comparative investigation of whether, and to what extent, the creation of an alternative persona entails the creation of a different textual style.
+
+We distinguish \emph{stylistic coherence}, the recurrence of linguistic patterns across recordings associated with a persona, from \emph{stylistic differentiation}, the extent to which these patterns distinguish identities enacted by the same artist. We use \emph{relative stylistic autonomy} to refer to the magnitude of this differentiation when considered against variation between distinct artists. A persona may be coherent but not differentiated from the performer's other identities, and a detectable difference need not be comparable in magnitude to differences between performers.
+
+The present study is organized around three questions. First, to what extent do independently documented, recurring hip-hop personae exhibit coherent and distinct textual styles? Second, how does this differentiation vary across artists, and how does it relate to the nominal, visual, and narrative resources through which personae are constructed? Third, do these relationships vary across periods of hip-hop history? The last question is exploratory, since historical comparisons must distinguish differences between generations of performers from changes within careers and from the uneven survival and availability of recordings.
+
+By addressing these questions, we seek to understand whether different practices of artistic self-multiplication are accompanied by different degrees and forms of textual stylistic autonomy. We do not assume that an alter ego is a failed artistic creation when its lyrics retain the style of its creator. On the contrary, the persistence of a shared style, the development of a distinct narrative identity, and the invention of a relatively autonomous textual voice are all potentially meaningful ways of constructing an alternative artistic self.
+
+% Subsequent sections are reserved for the validated corpus and actual results.
+\section{Corpus and Annotation}
+% Document sampling frame, sources, nominal/visual and narrative evidence,
+% speaker/performer/lyricist distinctions, ambiguous segments, and validation.
+\section{Measuring Stylistic Autonomy}
+% Specify estimands and baselines before reporting scores; match time, artist,
+% topic/context and recording length; separate exploratory analyses.
+\section{Results}
+% No results yet. Insert validated empirical findings only.
+\section{Discussion}
+% Interpret configurations of persona construction; distinguish text from performance.
+\section{Conclusion}
+% To be completed after analysis.
+
+\section*{Data Availability}
+% Verify publication permissions and deposit only legally shareable materials.
+Corpus metadata and code are being developed in the project repository. The final availability statement will specify which materials can be shared and the conditions for accessing protected lyrics.
+
+\section*{AI Disclosure Statement}
+ChatGPT (GPT-6.2) assisted with the initial organization of the literature review, bibliographic discovery, and drafting of this manuscript. This working draft requires author verification of all references, claims, and text; the final disclosure will be updated before submission.
+
+\bibliographystyle{abbrvnat}
+\bibliography{references}
+\end{document}
