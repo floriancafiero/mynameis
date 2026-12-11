@@ -1,0 +1,21 @@
+target_id,artist,title,year,priority,role_candidate,evidence_url
+V30R01,Eminem,Intro (Slim Shady),1997,high,Eminem / Slim Shady,https://www.eminem.net/the-slim-shady-ep/
+V30R02,Eminem,"Low Down, Dirty",1997,high,Slim Shady candidate,https://www.nme.com/features/hi-name-20-years-eminems-slim-shady-lp-told-2453201
+V30R03,Eminem,3 a.m.,2009,high,Slim Shady,https://www.academia.edu/33133681/Eminems_Lyrical_Personae_The_Everyman_the_Needy_Man_the_Hegemon_2009_
+V30R04,Eminem,Insane,2009,high,Slim Shady candidate,https://www.academia.edu/33133681/Eminems_Lyrical_Personae_The_Everyman_the_Needy_Man_the_Hegemon_2009_
+V30R05,Eminem,Mosh,2004,high,Marshall Mathers / Eminem,https://doi.org/10.1111/j.1540-5931.2010.00753.x
+V30R06,Eminem,Arose,2017,high,Marshall Mathers candidate,https://www.textezurkunst.de/en/issues/death-drive-and-sublimation/tamara-levitz-eminems-truth-tzk-137/
+V30R07,Eminem,Castle,2017,medium,Marshall Mathers curator hypothesis,https://link.springer.com/book/10.1007/978-3-030-79626-6
+V30R08,Eminem,The Ringer,2018,medium,Eminem curator hypothesis,https://link.springer.com/book/10.1007/978-3-030-79626-6
+V30R09,Eminem,Killshot,2018,medium,Eminem curator hypothesis,https://www.degruyterbrill.com/document/doi/10.1515/pr-2023-0033/html
+V30R10,Eminem,Darkness,2020,medium,narrative roles,https://www.textezurkunst.de/en/issues/death-drive-and-sublimation/tamara-levitz-eminems-truth-tzk-137/
+V30R11,NF,Intro III,2017,high,NF / Fear,https://rapzilla.com/2018-12-nf-dominates-tiktok-app-as-much-as-the-stream-charts/
+V30R12,NF,HOPE,2023,high,NF / former self,https://www.pluggedin.com/track-reviews/nf-hope/
+V30R13,NF,FEAR,2025,medium,NF / darkness pending,https://www.allmusic.com/album/fear-mw0004640791
+V30R14,Hopsin,Alone With Me,2021,high,inner voice,https://elevatormag.com/hopsin-speaks-to-the-dark-voice-living-in-his-head-in-alone-with-me
+V30R15,Joyner Lucas,Ross Capicchioni,2015,high,narrative roles,https://joynerlucas.com/a/s/pages/about-us
+V30R16,Joyner Lucas,I'm Not Racist,2017,high,narrative roles,https://www.washingtonpost.com/entertainment/music/joyner-lucas-has-a-heavy-handed-message-but-makes-it-look-good/2018/06/06/e63cc44e-69b1-11e8-bea7-c8eb28bc52b1_story.html
+V30R17,Kendrick Lamar,reincarnated,2024,high,narrative roles,https://www.nme.com/reviews/album/kendrick-lamar-gnx-review-3815647
+V30R19,The Notorious B.I.G.,Gimme the Loot,1994,high,narrative roles,https://therealhip-hop.com/a-conversation-with-easy-mo-bee/
+V30R20,The Notorious B.I.G.,Warning,1994,high,narrative roles,https://thequietus.com/opinion-and-essays/anniversary/the-notorious-big-ready-to-die/
+V30R21,Slick Rick,Lick the Balls,1988,medium,narrative roles pending,https://production--rtbs.netlify.app/articles/why-slick-rick-is-deserving-of-every-accolade/
