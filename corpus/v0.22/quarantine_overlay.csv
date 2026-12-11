@@ -1,0 +1,4 @@
+track_id,artist,title,persona,source_id,sha256,n_segments,n_tokens,status,note
+T0649,Logic,Legacy,Young Sinatra,3976895,d58e2b0396d46f2394c6c2aa8347f02e7a1da5e21f97747e2f4e59ea82a6e71b,5,860,quarantine_multivoice,"Narrative father child and mother; retain separate roles"
+T0650,Logic,ICONIC,Young Sinatra,3976900,d834f8d45259ab9b2dfb17272bb9bb5e508fecaaa96c127350a77bcfc535fc2c,3,727,quarantine_mixed_identity,"Mixed name references and repeated passage; not proof of voice switching"
+T0691,Gunna,Baby Birkin,Gunna,4328173,24b57325af096b810420c869a375039c2254baa2548e739b0485642875e32cfc,2,473,quarantine_comparator_overlap,"Wunna name appears in 2019 comparator; not proof of distinct role"
