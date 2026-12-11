@@ -1,0 +1,11 @@
+target_id,artist,search_artist,title,release,year,classification,priority,evidence_url,archive_status
+T0096,Kool Keith,Dr. Dooom,Who Killed Dr. Octagon?,"First Come, First Served",1999,short_skit,low,https://rapchive.com/news/kool-keith-becomes-villainous-dr-dooom-for-new-lp/,historical_id_missing_transcription
+T0419,Redman,Redman,A Day of Sooperman Lover,Whut? Thee Album,1992,recurring_persona_pair_pending,medium,https://www.hiphopnostalgia.com/2021/10/redman-whutthee-album-rap-pages-1992.html,historical_id_missing_transcription
+V29R01,Slick Rick,Slick Rick,Mona Lisa,The Great Adventures of Slick Rick,1988,narrative_roles,high,https://www.redbullmusicacademy.com/lectures/slick-rick/,new_title
+V29R02,Slick Rick,Slick Rick,KIT (What's the Scoop),The Great Adventures of Slick Rick,1988,narrative_roles,high,https://www.redbullmusicacademy.com/lectures/slick-rick/,new_title
+V29R03,Masta Ace,Masta Ace,Me and the Biz,Take a Look Around,1990,impersonation,high,https://albumism.com/features/masta-ace-debut-album-take-a-look-around-album-anniversary,new_title
+V29R04,K-Rino,K-Rino,The Debate,The Blood Doctrine,2008,narrative_roles,high,https://www.rapreviews.com/2009/01/k-rino-the-blood-doctrine/,new_title
+V29R05,K-Rino,K-Rino,Long Lost Daddy,The Blood Doctrine,2008,narrative_roles,high,https://www.rapreviews.com/2009/01/k-rino-the-blood-doctrine/,new_title
+V29R06,CEO Trayle,CEO Trayle,Alter Ego,Happy Halloween 3,2020,recurring_persona_pair_pending,high,https://www.youtube.com/watch?v=R-EtcA88s8Q,new_title
+V29R07,CEO Trayle,CEO Trayle,Alter Ego 2,HH5,2022,recurring_persona_pair,high,https://stereogum.com/2208993/ceo-trayle-hh5-interview/interviews,new_title
+V29R08,Doechii,Doechii,DENIAL IS A RIVER,Alligator Bites Never Heal,2024,narrative_inner_voice,high,https://stereogum.com/2300129/doechii-denial-is-a-river-music-theory/columns,new_title
