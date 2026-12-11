@@ -1,0 +1,11 @@
+artist,track_id,title,role_candidate,evidence_url,evidence_scope,status,required_check
+DMX,T0465,Damien,DMX and Damien,https://time.com/5952926/dmx-legacy-hip-hop/,producer confirms all voices performed by DMX,role_confirmed_boundary_pending,align individual turns and exclude chorus overlap
+DMX,T0466,The Omen (Damien II),DMX and Damien,https://rapzilla.com/2021-04-dmx-a-look-at-every-christian-rap-prayer-from-his-albums/,dialogue and Marilyn Manson feature,role_candidate_boundary_pending,exclude guest vocals and verify credits
+DMX,T0467,Damien III,DMX and Damien,https://www.theringer.com/2021/04/12/music/dmx-earl-simmons-syllabus-belly-damien-how-its-goin-down,trilogy narrative,role_candidate_boundary_pending,align turns and check performer
+"Tyler, the Creator",T0371,IFHY,Sam,https://www.youtube.com/watch?v=3lDqMx4rmFU,official video description distinguishes performed song from character performing it,role_candidate_boundary_pending,distinguish visual actor from lyrical speaker and exclude Pharrell
+"Tyler, the Creator",T0372,Pigs,Sam,https://www.sniffers.co.nz/article/tyler-the-creator-the-godfather-of-the-next-generation,critical narrative reading,role_candidate_boundary_pending,corroborate speaker independently
+"Tyler, the Creator",T0366,Answer,Wolf,https://www.sniffers.co.nz/article/tyler-the-creator-the-godfather-of-the-next-generation,critical narrative reading,role_candidate_boundary_pending,corroborate speaker independently
+"Tyler, the Creator",T0362,Jamba,Wolf,https://www.sniffers.co.nz/article/tyler-the-creator-the-godfather-of-the-next-generation,critical narrative reading,role_candidate_boundary_pending,exclude guest and corroborate speaker
+Kendrick Lamar,,For Sale? (Interlude),Lucy,https://www.newyorker.com/culture/cultural-comment/kendrick-lamar-pimp-butterfly,critical identification of Lucy voice,new_recording_needed,recover transcript and isolate Lucy turns
+Nas,,,Nas Escobar,https://www.rocksbackpages.com/Library/Article/nas-ticket-to-scribe,contemporary interview confirms moniker but not specific songs,persona_attested_only,find song-level evidence without blanket album attribution
+Nas,,,Nas Escobar,https://www.cigarandspirits.com/interviews/exclusives/celebrity-interviews/nas,retrospective identification of alter ego,persona_attested_only,find contemporaneous track-level evidence
